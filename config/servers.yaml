@@ -1,0 +1,25 @@
+---
+servers:
+  - name: app-server-1
+    host: 
+    username: 
+    password: 
+    role: app
+    services:
+      - jboss
+      - httpd
+
+  - name: db-server-1
+    host: 
+    username: 
+    password: 
+    role: db
+    services:
+      - postgresql
+
+email: 
+   sender_email: 
+   smtp_password: 
+   receiver_email: 
+   smtp_server: 
+   smtp_port: 

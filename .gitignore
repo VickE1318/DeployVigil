@@ -1,0 +1,5 @@
+logs/
+.env
+report.html
+__pycache__/
+.venv/
